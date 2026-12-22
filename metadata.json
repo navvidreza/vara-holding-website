@@ -1,0 +1,6 @@
+{
+  "name": "هلدینگ وارا | برق و اتوماسیون صنعتی",
+  "description": "هلدینگ وارا؛ طراحی و ساخت تابلوهای برق قدرت و فرمان، برنامه‌نویسی PLC زیمنس، HMI، درایو و راه‌اندازی سیستم‌های کنترل صنعتی. از تابلو تا برنامه؛ کنترل صنعتی، یکجا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

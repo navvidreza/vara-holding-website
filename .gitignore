@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+# Large binaries belong in GitHub Releases, not the repo
+*.zip
+*.exe
